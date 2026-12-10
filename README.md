@@ -64,7 +64,7 @@ Chaque faille est documentée avec son score **CVSS 3.1** dans le rapport (`docs
 
 > ⚠️ **SPOILER** — la vidéo montre la solution complète.
 
-[Démo / Résolution complète (42 min)](https://youtu.be/2EvoOxZz8dY)
+[Démo / Résolution complète (42 min)](https://www.youtube.com/watch?v=2EvoOxZz8dY)
 
 ## 👥 Équipe
 
